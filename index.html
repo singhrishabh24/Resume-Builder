@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume Maker</title>
+  <meta name="description" content="Create a professional resume in minutes. Choose a template, fill details, and export to PDF." />
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">Resume Maker</div>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#templates">Templates</a>
+        <a href="#builder">Builder</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#builder" class="btn" style="margin-left:16px;">Create Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Create a professional resume in minutes</h1>
+      <p>Choose a template, add details, and export to PDF. Simple, clean, and ATS‑friendly.</p>
+      <div class="row">
+        <a class="btn" href="#templates">Start for Free</a>
+        <a class="btn alt" href="#features">How it works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <h2>Why use Resume Maker</h2>
+      <p class="lead">Focus on content while we handle layout and formatting.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>ATS‑friendly</h3>
+          <p>Clean structure and readable text that passes common tracking systems.</p>
+        </div>
+        <div class="card">
+          <h3>Live preview</h3>
+          <p>Edit and see changes instantly—no formatting surprises.</p>
+        </div>
+        <div class="card">
+          <h3>Easy export</h3>
+          <p>Download a crisp PDF or share a private link when applying.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Templates -->
+  <section id="templates" class="section">
+    <div class="container">
+      <h2>Templates</h2>
+      <p class="lead">Pick a style, then customize in the Builder below.</p>
+
+      <div class="filters">
+        <a href="#group-modern" class="chip">Modern</a>
+        <a href="#group-minimal" class="chip">Minimal</a>
+        <a href="#group-classic" class="chip">Classic</a>
+        <a href="#group-creative" class="chip">Creative</a>
+      </div>
+
+      <!-- Modern -->
+      <div id="group-modern" class="template-group">
+        <div class="group-head">
+          <h3>Modern</h3>
+          <span class="tag">Polished layouts with clear hierarchy</span>
+        </div>
+        <div class="grid-4">
+          <div class="card template-card" data-template="modern-a">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/65da98ba-321a-447d-b527-4001897c93a2.png" alt="Modern A template preview" />
+            <div class="row-between">
+              <strong>Modern A</strong>
+              <button class="btn alt preview-btn" data-template="modern-a">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Popular</span>
+              <a class="btn use-template" href="#builder" data-template="modern-a">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="modern-b">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/6a94f023-4ec9-4b38-8992-88598e907c59.png" alt="Modern B template preview" />
+            <div class="row-between">
+              <strong>Modern B</strong>
+              <button class="btn alt preview-btn" data-template="modern-b">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">ATS‑Ready</span>
+              <a class="btn use-template" href="#builder" data-template="modern-b">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="modern-c">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/ffa2e280-84ff-43b7-89a4-f474a096685e.png" alt="Modern C template preview" />
+            <div class="row-between">
+              <strong>Modern C</strong>
+              <button class="btn alt preview-btn" data-template="modern-c">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Clean</span>
+              <a class="btn use-template" href="#builder" data-template="modern-c">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="modern-d">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/13f830c7-63d7-41d5-ad37-2e1e2d93ffbf.png" alt="Modern D template preview" />
+            <div class="row-between">
+              <strong>Modern D</strong>
+              <button class="btn alt preview-btn" data-template="modern-d">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Professional</span>
+              <a class="btn use-template" href="#builder" data-template="modern-d">Use Template</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Minimal -->
+      <div id="group-minimal" class="template-group">
+        <div class="group-head">
+          <h3>Minimal</h3>
+          <span class="tag">Simple, airy, highly scannable</span>
+        </div>
+        <div class="grid-4">
+          <div class="card template-card" data-template="minimal-a">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/23188f81-90f1-478b-bf32-26de1b5b6435.png" alt="Minimal A template preview" />
+            <div class="row-between">
+              <strong>Minimal A</strong>
+              <button class="btn alt preview-btn" data-template="minimal-a">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">ATS‑Friendly</span>
+              <a class="btn use-template" href="#builder" data-template="minimal-a">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="minimal-b">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/ab3ddb2c-4847-43ff-b4b0-cd1a817023fa.png" alt="Minimal B template preview" />
+            <div class="row-between">
+              <strong>Minimal B</strong>
+              <button class="btn alt preview-btn" data-template="minimal-b">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Compact</span>
+              <a class="btn use-template" href="#builder" data-template="minimal-b">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="minimal-c">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/30c79020-1deb-4d4d-b9c8-7684d3462b5a.png" alt="Minimal C template preview" />
+            <div class="row-between">
+              <strong>Minimal C</strong>
+              <button class="btn alt preview-btn" data-template="minimal-c">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">One‑Page</span>
+              <a class="btn use-template" href="#builder" data-template="minimal-c">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="minimal-d">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/16f3d76d-cfa6-419a-8e05-224ff39c8670.png" alt="Minimal D template preview" />
+            <div class="row-between">
+              <strong>Minimal D</strong>
+              <button class="btn alt preview-btn" data-template="minimal-d">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Balanced</span>
+              <a class="btn use-template" href="#builder" data-template="minimal-d">Use Template</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Classic -->
+      <div id="group-classic" class="template-group">
+        <div class="group-head">
+          <h3>Classic</h3>
+          <span class="tag">Traditional structure, refined type</span>
+        </div>
+        <div class="grid-4">
+          <div class="card template-card" data-template="classic-a">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/44bf44d9-6a81-4dac-82da-35abad0d0646.png" alt="Classic A template preview" />
+            <div class="row-between">
+              <strong>Classic A</strong>
+              <button class="btn alt preview-btn" data-template="classic-a">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Conservative</span>
+              <a class="btn use-template" href="#builder" data-template="classic-a">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="classic-b">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/bd344b4b-adfc-44ae-a0a8-1360b4b97c67.png" alt="Classic B template preview" />
+            <div class="row-between">
+              <strong>Classic B</strong>
+              <button class="btn alt preview-btn" data-template="classic-b">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Two‑Column</span>
+              <a class="btn use-template" href="#builder" data-template="classic-b">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="classic-c">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/4da4f0bb-94f0-43f4-bd38-496cd9e22011.png" alt="Classic C template preview" />
+            <div class="row-between">
+              <strong>Classic C</strong>
+              <button class="btn alt preview-btn" data-template="classic-c">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Print‑Ready</span>
+              <a class="btn use-template" href="#builder" data-template="classic-c">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="classic-d">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/6f5f36ec-2954-492e-8ef9-78296c67e098.png" alt="Classic D template preview" />
+            <div class="row-between">
+              <strong>Classic D</strong>
+              <button class="btn alt preview-btn" data-template="classic-d">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Readable</span>
+              <a class="btn use-template" href="#builder" data-template="classic-d">Use Template</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Creative -->
+      <div id="group-creative" class="template-group">
+        <div class="group-head">
+          <h3>Creative</h3>
+          <span class="tag">Expressive styles for portfolio roles</span>
+        </div>
+        <div class="grid-4">
+          <div class="card template-card" data-template="creative-a">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/2a8c05ea-8fcd-4540-987a-041cdfe23d2e.png" alt="Creative A template preview" />
+            <div class="row-between">
+              <strong>Creative A</strong>
+              <button class="btn alt preview-btn" data-template="creative-a">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Visual</span>
+              <a class="btn use-template" href="#builder" data-template="creative-a">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="creative-b">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/77a71e2d-5133-470d-ad5e-1c0c6c2517ab.png" alt="Creative B template preview" />
+            <div class="row-between">
+              <strong>Creative B</strong>
+              <button class="btn alt preview-btn" data-template="creative-b">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Portfolio‑Ready</span>
+              <a class="btn use-template" href="#builder" data-template="creative-b">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="creative-c">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/7a6ef2dd-a1a4-46dd-a66c-6cd1537b2bd2.png" alt="Creative C template preview" />
+            <div class="row-between">
+              <strong>Creative C</strong>
+              <button class="btn alt preview-btn" data-template="creative-c">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Bold</span>
+              <a class="btn use-template" href="#builder" data-template="creative-c">Use Template</a>
+            </div>
+          </div>
+          <div class="card template-card" data-template="creative-d">
+            <img class="thumb" src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/c7ca3c29-30fa-49c7-8a85-d8261fe748ef.png" alt="Creative D template preview" />
+            <div class="row-between">
+              <strong>Creative D</strong>
+              <button class="btn alt preview-btn" data-template="creative-d">Preview</button>
+            </div>
+            <div class="row-between" style="margin-top:8px;">
+              <span class="tag">Colorful</span>
+              <a class="btn use-template" href="#builder" data-template="creative-d">Use Template</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Builder -->
+  <section id="builder" class="section builder">
+    <div class="container">
+      <h2>Builder</h2>
+      <p class="lead">Fill your details. The preview updates as you type. Switch templates anytime.</p>
+
+      <div class="builder-grid">
+        <!-- Form -->
+        <form id="resume-form" class="card form" autocomplete="off">
+          <!-- Basic Info -->
+          <div class="row-2">
+            <label>
+              <span>Title</span>
+              <input type="text" name="title" placeholder="e.g., Product Designer" />
+            </label>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="e.g., Priya Sharma" />
+            </label>
+          </div>
+
+          <div class="row-2">
+            <label>
+              <span>Phone</span>
+              <input type="tel" name="phone" placeholder="+91 98765 43210" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="name@email.com" />
+            </label>
+          </div>
+
+          <div class="row-2">
+            <label>
+              <span>LinkedIn URL</span>
+              <input type="url" name="linkedin" placeholder="https://linkedin.com/in/..." />
+            </label>
+            <label>
+              <span>Portfolio URL</span>
+              <input type="url" name="portfolio" placeholder="https://your-portfolio.com" />
+            </label>
+          </div>
+
+          <!-- Professional Summary -->
+          <label>
+            <span>Professional Summary</span>
+            <textarea name="summary" rows="4" placeholder="2–4 sentences that summarize your experience and strengths"></textarea>
+          </label>
+
+          <!-- Work Experience (repeatable) -->
+          <fieldset class="group" data-group="experience">
+            <legend>Work Experience</legend>
+            <div class="items" id="exp-items"></div>
+            <button type="button" class="btn alt add-item" data-add="experience">+ Add another experience</button>
+          </fieldset>
+
+          <!-- Education (repeatable) -->
+          <fieldset class="group" data-group="education">
+            <legend>Educational Details</legend>
+            <div class="items" id="edu-items"></div>
+            <button type="button" class="btn alt add-item" data-add="education">+ Add another education</button>
+          </fieldset>
+
+          <!-- Skills -->
+          <label>
+            <span>Skills (comma-separated)</span>
+            <input type="text" name="skills" placeholder="Figma, Prototyping, UX Writing" />
+          </label>
+
+          <!-- Projects (repeatable) -->
+          <fieldset class="group" data-group="projects">
+            <legend>Projects</legend>
+            <div class="items" id="proj-items"></div>
+            <button type="button" class="btn alt add-item" data-add="projects">+ Add another project</button>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="button" id="clear-data" class="btn alt">Clear</button>
+            <button type="button" id="download-pdf" class="btn">Download PDF</button>
+          </div>
+          <p class="mini-hint">Your data is saved locally in the browser.</p>
+        </form>
+
+        <!-- Live Preview -->
+        <div class="card preview-pane">
+          <div class="template-switch">
+            <span>Selected:</span>
+            <select id="template-picker" aria-label="Template">
+              <option value="modern-a">Modern A</option>
+              <option value="modern-b">Modern B</option>
+              <option value="modern-c">Modern C</option>
+              <option value="modern-d">Modern D</option>
+              <option value="minimal-a">Minimal A</option>
+              <option value="minimal-b">Minimal B</option>
+              <option value="minimal-c">Minimal C</option>
+              <option value="minimal-d">Minimal D</option>
+              <option value="classic-a">Classic A</option>
+              <option value="classic-b">Classic B</option>
+              <option value="classic-c">Classic C</option>
+              <option value="classic-d">Classic D</option>
+              <option value="creative-a">Creative A</option>
+              <option value="creative-b">Creative B</option>
+              <option value="creative-c">Creative C</option>
+              <option value="creative-d">Creative D</option>
+            </select>
+          </div>
+
+          <div id="resume-preview" class="resume resume--modern-a">
+            <header class="resume-head">
+              <h1 class="r-name">Your Name</h1>
+              <div class="r-title">Job Title</div>
+              <div class="r-meta">
+                <span class="r-phone"></span>
+                <span class="r-email"></span>
+                <span class="r-linkedin"></span>
+                <span class="r-portfolio"></span>
+              </div>
+            </header>
+
+            <section class="resume-section">
+              <h2>Professional Summary</h2>
+              <p class="r-summary"></p>
+            </section>
+
+            <section class="resume-section">
+              <h2>Work Experience</h2>
+              <ul class="r-experience"></ul>
+            </section>
+
+            <section class="resume-section">
+              <h2>Education</h2>
+              <ul class="r-education"></ul>
+            </section>
+
+            <section class="resume-section">
+              <h2>Skills</h2>
+              <ul class="r-skills"></ul>
+            </section>
+
+            <section class="resume-section">
+              <h2>Projects</h2>
+              <ul class="r-projects"></ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <h2>What users say</h2>
+      <div class="grid-3">
+        <div class="card"><p>"Finished my resume in 15 minutes and got interviews the same week."</p><strong>— Priya</strong></div>
+        <div class="card"><p>"The export is clean and looks great when printed."</p><strong>— Shivam</strong></div>
+        <div class="card"><p>"Switching templates didn't break anything. Smooth."</p><strong>— Arpit</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Resume Maker · <a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#contact" id="contact-link">Contact</a>
+    </div>
+  </footer>
+
+  <!-- Preview Modal -->
+  <div id="preview-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h3 id="modal-title">Template Preview</h3>
+      <div class="modal-body">
+        <img id="modal-image" src="" alt="Template preview" />
+      </div>
+      <div class="modal-footer">
+        <button class="btn alt" onclick="closePreviewModal()">Close</button>
+        <button class="btn" id="modal-use-template">Use This Template</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Modal -->
+  <div id="contact-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeContactModal()">&times;</button>
+      <h3 id="contact-modal-title">Contact Us</h3>
+      <div class="modal-body">
+        <form id="contact-form">
+          <div class="contact-form-group">
+            <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" name="name" required placeholder="Your full name">
+          </div>
+          <div class="contact-form-group">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" name="email" required placeholder="your.email@example.com">
+          </div>
+          <div class="contact-form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn alt" onclick="closeContactModal()">Cancel</button>
+        <button class="btn" id="send-contact-btn">Send Message</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="home.js" defer></script>
+</body>
+</html>
+
